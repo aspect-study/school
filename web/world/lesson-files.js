@@ -396,7 +396,8 @@
         "lessons/17-recorder-expression.js",
         "lessons/18-art-mediums.js",
         "lessons/19-okir-patterns.js",
-        "lessons/20-art-techniques.js"
+        "lessons/20-art-techniques.js",
+        "lessons/21-christmas-song.js"
       ]
     },
     "rally-ready": {

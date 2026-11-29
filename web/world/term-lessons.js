@@ -189,7 +189,7 @@
       ]
     },
     "rhythm-hues": {
-      "lessons": 8,
+      "lessons": 9,
       "exams": 0,
       "ids": [
         "vocal-music",
@@ -199,7 +199,8 @@
         "recorder-expression",
         "art-mediums",
         "okir-patterns",
-        "art-techniques"
+        "art-techniques",
+        "christmas-song"
       ]
     },
     "rally-ready": {

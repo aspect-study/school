@@ -488,6 +488,7 @@ const PRECACHE = [
   'subjects/grade-5/music-arts/lessons/18-art-mediums.js',
   'subjects/grade-5/music-arts/lessons/19-okir-patterns.js',
   'subjects/grade-5/music-arts/lessons/20-art-techniques.js',
+  'subjects/grade-5/music-arts/lessons/21-christmas-song.js',
   'subjects/grade-5/music-arts/strategy.js',
   'subjects/grade-5/music-arts/subject.json',
   'subjects/grade-5/music-arts/type-it.js',
