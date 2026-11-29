@@ -342,7 +342,8 @@
         "lessons/25-kondisyunal.js",
         "lessons/26-pokus-layon.js",
         "lessons/27-reyna-danaya.js",
-        "lessons/28-elemento-multimedia.js"
+        "lessons/28-elemento-multimedia.js",
+        "lessons/29-manghahabi-pangarap.js"
       ]
     },
     "rise-shine": {

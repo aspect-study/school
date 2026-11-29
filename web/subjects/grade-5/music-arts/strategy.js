@@ -50,6 +50,11 @@ StudyKit.content('strategy', [
     body: 'Rock &amp; wood = <b>carved, shaped</b>; metal = <b>cast, hammered</b>; mud &amp; clay = <b>formed, fired</b>; plant fibers = <b>woven, dyed</b>. Okir: <b>male = curvilinear</b>, <b>female = geometry</b>. <b>Ikat = tie</b> threads before dyeing; <b>batik = wax</b> before dyeing.'
   },
   {
+    kicker: 'Song Practice Tip',
+    title: 'Key of F means B-flat',
+    body: 'We Wish You a Merry Christmas uses 7 notes: <b>C D E F G A B&#9837;</b>. B&#9837; = thumb + holes <b>1, 3, 4</b> (hole 2 open), only in <b>Line 3</b>. Line 1 starts on <b>low C</b>; Line 4 <b>ends on F</b>.'
+  },
+  {
     kicker: 'General Tip',
     title: 'Reread before you finalize',
     body: 'Read the question one more time with your answer in mind. Check for little words like <b>NOT</b>, <b>ONLY</b>, <b>FIRST</b> and <b>NEXT</b> &mdash; they change the answer.'

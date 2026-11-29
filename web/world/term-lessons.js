@@ -152,7 +152,7 @@
       ]
     },
     "wikaharian": {
-      "lessons": 8,
+      "lessons": 9,
       "exams": 0,
       "ids": [
         "mundosalaro",
@@ -162,7 +162,8 @@
         "kondisyunal",
         "pokuslayon",
         "reynadanaya",
-        "elementomultimedia"
+        "elementomultimedia",
+        "manghahabipangarap"
       ]
     },
     "rise-shine": {

@@ -17,5 +17,7 @@ StudyKit.content('typeIt', {
   'The hagabi is a symbol of wealth for which people?': [],
   'What does the okir motif NAGA stand for?': [],
   'Tying threads before dyeing is called ___.': [],
-  'Applying wax before dyeing is called ___.': []
+  'Applying wax before dyeing is called ___.': [],
+  'In what key are the recorder notes of the verse?': [],
+  'Line 4 of the song ends on which note?': []
 });

@@ -438,6 +438,7 @@ const PRECACHE = [
   'subjects/grade-5/filipino/lessons/26-pokus-layon.js',
   'subjects/grade-5/filipino/lessons/27-reyna-danaya.js',
   'subjects/grade-5/filipino/lessons/28-elemento-multimedia.js',
+  'subjects/grade-5/filipino/lessons/29-manghahabi-pangarap.js',
   'subjects/grade-5/filipino/strategy.js',
   'subjects/grade-5/filipino/subject.json',
   'subjects/grade-5/filipino/type-it.js',
