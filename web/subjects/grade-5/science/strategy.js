@@ -80,6 +80,11 @@ StudyKit.content('strategy', [
     body: 'Butterfly and mosquito: <b>egg &rarr; larva &rarr; pupa &rarr; adult</b>. Frog: <b>egg &rarr; tadpole &rarr; froglet &rarr; adult</b>. Bird: <b>egg &rarr; hatching &rarr; chick &rarr; adult</b>. Human: <b>infancy &rarr; childhood &rarr; adolescence &rarr; adulthood &rarr; old age</b>. Plant: <b>seed &rarr; germination &rarr; seedling &rarr; mature plant &rarr; flowering &rarr; seed formation</b>. Blends in = <b>camouflage</b>; looks like another living thing = <b>mimicry</b>.'
   },
   {
+    kicker: 'Forces Tip',
+    title: 'Touching or not touching?',
+    body: '<b>Friction</b> is a <b>contact</b> force: it needs two surfaces rubbing, slows or stops motion, and makes heat. Rough = more, smooth or oiled = less. <b>Gravity</b> is a <b>non-contact</b> force: it pulls without touching. <b>Mass</b> (g, kg) never changes; <b>weight</b> (N) changes with gravity. Earth&rsquo;s gravity = <b>9.8 m/s²</b>.'
+  },
+  {
     kicker: 'General Tip',
     title: 'Reread before you finalize',
     body: 'Read the question once more with your answer in mind. If it still matches what the lesson actually said, you have got it.'

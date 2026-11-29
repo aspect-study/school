@@ -67,5 +67,8 @@ StudyKit.content('typeIt', {
   'What is a baby bird called right after it breaks out of its eggshell?': [],
   'What is the windpipe also called?': [],
   'What is the process of spreading seeds away from the parent plant to new places where they can grow?': [],
-  'What are chemical messengers produced by the endocrine glands that help control growth, development, and other body processes?': []
+  'What are chemical messengers produced by the endocrine glands that help control growth, development, and other body processes?': [],
+  'Which tool can measure the force needed to pull an object at a steady speed?': [],
+  'Which force is responsible for objects falling to the ground?': [],
+  'In which unit is weight measured?': ['newton', 'newtons', 'N']
 });
