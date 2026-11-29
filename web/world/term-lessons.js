@@ -137,14 +137,18 @@
       ]
     },
     "page-turners": {
-      "lessons": 5,
+      "lessons": 9,
       "exams": 0,
       "ids": [
         "actionverbs",
         "linkinghelping",
         "explanation",
         "newsreport",
-        "deliveringnews"
+        "deliveringnews",
+        "purpose2",
+        "narrative2",
+        "freytag",
+        "sequencing2"
       ]
     },
     "wikaharian": {
@@ -162,11 +166,14 @@
       ]
     },
     "rise-shine": {
-      "lessons": 2,
+      "lessons": 5,
       "exams": 0,
       "ids": [
         "caring",
-        "compassion"
+        "compassion",
+        "family",
+        "ofw",
+        "ofwgratitude"
       ]
     },
     "math-mastery": {
@@ -210,7 +217,7 @@
       ]
     },
     "life-lab": {
-      "lessons": 14,
+      "lessons": 18,
       "exams": 0,
       "ids": [
         "circulatory",
@@ -226,7 +233,11 @@
         "camouflagemimicry",
         "plantlifecycle",
         "birdlifecycle",
-        "st1review"
+        "st1review",
+        "friction",
+        "frictionheat",
+        "gravity",
+        "massweight"
       ]
     },
     "craft-corner": {

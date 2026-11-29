@@ -302,7 +302,11 @@
         "lessons/25-linking-helping.js",
         "lessons/26-explanation-text.js",
         "lessons/27-news-report.js",
-        "lessons/28-delivering-news.js"
+        "lessons/28-delivering-news.js",
+        "lessons/29-purpose-four.js",
+        "lessons/30-narrative-elements.js",
+        "lessons/31-freytag-flashback.js",
+        "lessons/32-sequencing-events.js"
       ]
     },
     "wikaharian": {
@@ -361,7 +365,10 @@
         "lessons/12-ewaste.js",
         "lessons/13-devices.js",
         "lessons/14-caring.js",
-        "lessons/15-compassion.js"
+        "lessons/15-compassion.js",
+        "lessons/16-family.js",
+        "lessons/17-ofw.js",
+        "lessons/18-ofwgratitude.js"
       ]
     },
     "rhythm-hues": {
@@ -463,7 +470,11 @@
         "lessons/29-camouflagemimicry.js",
         "lessons/30-plantlifecycle.js",
         "lessons/31-birdlifecycle.js",
-        "lessons/32-st1review.js"
+        "lessons/32-st1review.js",
+        "lessons/33-friction.js",
+        "lessons/34-frictionheat.js",
+        "lessons/35-gravity.js",
+        "lessons/36-massweight.js"
       ]
     },
     "craft-corner": {

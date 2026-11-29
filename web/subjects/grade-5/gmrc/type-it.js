@@ -5,5 +5,8 @@ StudyKit.content('typeIt', {
   'Christians read and honor this sacred book. What is it called?': ['Bible'],
   'Muslims read and honor this sacred book. What is it called?': ['Quran', 'Qur\'an'],
   'When people get sick, what is crucial for their recovery?': [],
-  'You should treat persons with disabilities with the same respect and consideration you would want for whom?': []
+  'You should treat persons with disabilities with the same respect and consideration you would want for whom?': [],
+  'Who guide and care for their children?': [],
+  'What does OFW stand for?': [],
+  'Which government help gives free training and seminars to improve the skills of OFWs?': []
 });

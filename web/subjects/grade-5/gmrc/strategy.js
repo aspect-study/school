@@ -45,6 +45,11 @@ StudyKit.content('strategy', [
     body: '<b>Sympathy</b> = you only feel sorry. <b>Compassion</b> = you feel it AND act to help. For the <b>sick</b>: quiet, medicine, meals, visit. For the <b>elderly</b>: grateful, polite, help, listen. For <b>PWDs</b>: understand, no teasing, same respect, empower &mdash; and ask permission before helping.'
   },
   {
+    kicker: 'Family and OFW Tip',
+    title: 'Match the clue word to the name',
+    body: 'Family characteristics: <b>difficult times</b> = Supportive, <b>duties at home</b> = Responsible, <b>needs</b> = Caring. OFW family: <b>call often</b> = Constant Communication, <b>back home</b> = Spend Quality Time. Government help: <b>E-T-H-S</b> = Educational Programs, Continuous Training, Health Care System, Security System.'
+  },
+  {
     kicker: 'General Tip',
     title: 'Reread before you finalize',
     body: 'After choosing an answer, read the question one more time with your answer in mind. If it still makes sense and feels responsible and kind, you’ve got it right.'
