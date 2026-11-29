@@ -23,7 +23,11 @@
         "lessons/12-surfing-the-web.js",
         "lessons/13-using-hyperlinks.js",
         "lessons/14-searching-online.js",
-        "lessons/15-staying-safe-online.js"
+        "lessons/15-staying-safe-online.js",
+        "lessons/16-the-microsoft-office-gui.js",
+        "lessons/17-the-active-window.js",
+        "lessons/18-the-ribbon-and-quick-access-toolbar.js",
+        "lessons/19-more-word-tools.js"
       ]
     },
     "word-train": {

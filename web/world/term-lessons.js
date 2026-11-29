@@ -4,14 +4,18 @@
   'use strict';
   var TERMS = {
     "byte-buddies": {
-      "lessons": 5,
+      "lessons": 9,
       "exams": 0,
       "ids": [
         "Using the Internet Browser",
         "Surfing the Web",
         "Using Hyperlinks",
         "Searching Online",
-        "Staying Safe Online"
+        "Staying Safe Online",
+        "The Microsoft Office GUI",
+        "The Active Window",
+        "The Ribbon and Quick Access Toolbar",
+        "More Word Tools"
       ]
     },
     "word-train": {

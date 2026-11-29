@@ -26,5 +26,9 @@ StudyKit.content('typeIt', {
   'The World Wide Web is like a BIG ___ full of pages and pictures.': [],
   'When the pointer turns into a ___, it&rsquo;s a link!': [],
   'You want to learn about cats. What keyword do you type?': [],
-  'Be kind. Avoid ___.': ['stranger']
+  'Be kind. Avoid ___.': ['stranger'],
+  'What does GUI stand for?': [],
+  'What is the blinking line that shows where you type next?': [],
+  'The Navigation pane is like a ___.': [],
+  'You want to save your document with a new name. What do you click?': ['saveas']
 });

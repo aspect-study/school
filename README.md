@@ -54,7 +54,7 @@ The Filipino and Araling Panlipunan games keep the textbook's Filipino wording a
 | Word Train (`english/`) | English | 22 | Alphabet, onset and rime, CVC words, nouns, pronouns, verbs, adjectives, sentences, intonation, sequencing, synonyms and antonyms, kinds of sentences, story elements, character traits |
 | Batang Bayani (`makabansa/`) | Makabansa | 23 | Komunidad, klima, mapa, mga tungkulin, kultura, mga pagdiriwang, katutubong pamayanan |
 | Growing Good (`gmrc/`) | GMRC | 15 | Family, feelings, prayer, saving, obeying, talents, good relationships, public properties, patience, honesty, cleanliness and orderliness, faith and religion |
-| Byte Buddies (`computer/`) | Computer | 15 | Computer care, parts, the desktop, the Internet, the web browser, links, searching, online safety |
+| Byte Buddies (`computer/`) | Computer | 19 | Computer care, parts, the desktop, the Internet, the web browser, links, searching, online safety, the Office screen and Word tools |
 | Science Detectives (`science/`) | Science | 13 | Body, senses, objects, animals, habitats, plants, interactions, caring for nature, position and movement |
 
 ## How a game works

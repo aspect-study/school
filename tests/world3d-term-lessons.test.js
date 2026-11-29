@@ -55,7 +55,8 @@ test('the inline Math list counts each lesson object on its own: any key order, 
 
 test('a Grade 2 lesson file has no id, so its plain title is the id its game keys it by', () => {
   const t = require(worldFile('term-lessons.js'))['byte-buddies'];
-  assert.deepEqual(t.ids, ['Using the Internet Browser', 'Surfing the Web', 'Using Hyperlinks', 'Searching Online', 'Staying Safe Online']);
+  assert.deepEqual(t.ids, ['Using the Internet Browser', 'Surfing the Web', 'Using Hyperlinks', 'Searching Online', 'Staying Safe Online',
+    'The Microsoft Office GUI', 'The Active Window', 'The Ribbon and Quick Access Toolbar', 'More Word Tools']);
 });
 
 test('History Explorers lists its fifteen Term 2 lesson ids', () => {
