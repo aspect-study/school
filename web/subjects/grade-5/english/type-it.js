@@ -35,5 +35,10 @@ StudyKit.content('typeIt', {
   'Helping verbs are also called&hellip;': ['auxiliary'],
   'A helping verb and the main verb together form a&hellip;': [],
   'What is the first paragraph of a news report called?': ['the lead'],
-  'What is the conclusion of a news report called?': ['tail']
+  'What is the conclusion of a news report called?': ['tail'],
+  'When an author wants to <b>share feelings, thoughts, or personal experiences</b>, the purpose is to&hellip;': [],
+  'A character who undergoes a <b>significant change or growth</b> throughout the story is&hellip;': [],
+  'A character who <b>remains largely the same</b> from the beginning to end is&hellip;': [],
+  'Which part is the <b>peak</b> of the story, the most exciting and intense moment?': [],
+  'In which part are <b>all conflicts resolved</b> and the <b>characters’ fates revealed</b>?': []
 });

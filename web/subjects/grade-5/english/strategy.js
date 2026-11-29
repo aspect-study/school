@@ -83,5 +83,15 @@ StudyKit.content('strategy', [
     kicker: 'Text Types Tip',
     title: 'Explanation text or news report?',
     body: 'How or why something happens, with steps like First, Next, As a result &rarr; <b>explanation text</b>. A recent real event with Who, What, Where, When and quotes &rarr; <b>news report</b>. News report parts: lead, body, tail.'
+  },
+  {
+    kicker: 'Term 2 Purpose Tip',
+    title: 'Persuade, inform, entertain, or express?',
+    body: 'Should, Sign, Stop, Switch today &rarr; <b>persuade</b>. Just the facts, numbers and dates &rarr; <b>inform</b>. A funny or silly event &rarr; <b>entertain</b>. I felt, my heart &rarr; <b>express</b>. A text can also have a second purpose.'
+  },
+  {
+    kicker: 'Freytag Tip',
+    title: 'Up the pyramid and down',
+    body: 'Exposition (meet everyone) &rarr; rising action (tension builds) &rarr; climax (the peak, no going back) &rarr; falling action (tension decreases, loose ends tied) &rarr; resolution (all conflicts resolved, fates revealed). A jump back in time is a <b>flashback</b>.'
   }
 ]);
