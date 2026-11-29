@@ -34,5 +34,7 @@ StudyKit.content('typeIt', {
   'Saan pupunta si Danaya at si Nanay para tumingin ng damit na maaari niyang isuot?': [],
   'Sino ang mahiwagang babaeng may suot na magarbong damit na nakilala ni Danaya sa silid-aklatan?': [],
   'Anong elemento ng tekstong multimedia ang sumasagot sa tanong na &ldquo;Tungkol saan ang tekstong multimedia?&rdquo;': [],
-  'Anong elemento ng tekstong multimedia ang tumutukoy sa layunin sa paglikha nito?': []
+  'Anong elemento ng tekstong multimedia ang tumutukoy sa layunin sa paglikha nito?': [],
+  'Sino ang sumulat ng maikling kwentong pambata na &ldquo;Manghahabi ng Pangarap&rdquo;?': ['Rosales', 'Christopher Rosales'],
+  'Ano ang laging gustong gawin ni Bulay?': []
 });
