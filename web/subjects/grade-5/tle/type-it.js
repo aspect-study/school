@@ -25,5 +25,8 @@ StudyKit.content('typeIt', {
   'Which material is used for wrapping wires and insulating and protecting electrical connections?': [],
   'Lauan is also known as&hellip;': [],
   'A carpenter works for 3 hours. The hourly wage is ₱200. What is the labor cost?': ['600', 'P600', '600 pesos'],
-  'In the spreadsheet-based approach, which example of an overhead cost is allocated per project?': []
+  'In the spreadsheet-based approach, which example of an overhead cost is allocated per project?': [],
+  'Which material is applied to fill the scratch?': [],
+  'Which tool would you use to measure the length of the broken chair leg?': ['pull push rule', 'pullpush rule'],
+  'Practice: The total costs for providing a service are ₱3,000 for 3 service units. What is the cost per service unit?': ['1000', '1,000', 'P1000', 'P1,000', '1000 pesos']
 });

@@ -500,7 +500,8 @@
         "lessons/13-safety-measuring.js",
         "lessons/14-repair-tools.js",
         "lessons/15-repair-materials.js",
-        "lessons/16-service-cost.js"
+        "lessons/16-service-cost.js",
+        "lessons/17-repairing-wood.js"
       ]
     }
   };

@@ -39,7 +39,7 @@ The offline cache list is in `web/sw.js`. `tests/pwa.test.js` fails if any file 
 | Life Lab (`science/`) | Science | 31 | Matter, measurement, scientific method, microorganisms, plant and animal groups, human organ systems, organ systems of frogs and birds, life cycles, camouflage and mimicry |
 | Rise & Shine (`gmrc/`) | GMRC | 18 | Self, saving, dignity, faith, traffic rules, manners, gratitude, e-waste, caring for others and compassion, family, OFWs |
 | Rally Ready (`pe-health/`) | P.E. & Health | 24 | Net and wall games, ABC skills, pickleball, practical skills test, stress and coping, bullying, life skills, relaxation, Siyatong, puberty, badminton, medicine safety, gateway drugs |
-| Craft Corner (`tle/`) | TLE | 15 | Home furnishings, embroidery, crochet, sewing, wood, bamboo and metals, common damages, safety and measuring, repair tools and materials |
+| Craft Corner (`tle/`) | TLE | 17 | Home furnishings, embroidery, crochet, sewing, wood, bamboo and metals, common damages, safety and measuring, repair tools and materials, service cost, repairing wooden products |
 | Rhythm & Hues (`music-arts/`) | Music & Arts | 17 | Precolonial songs, instruments, dance, vocal music, epic chants, drama and visual arts; recorder history, consorts, parts, care, notes, fingerings, technique and expression |
 | Net Navigators (`computer/`) | Computer | 20 | Search engines and keywords, evaluating websites, file sharing and its risks, online storage, netiquette, chat and IM, discussion boards, MS Word (the window, documents, pictures, shapes, SmartArt, charts, tables), flyers and posters with the Print pane, PowerPoint (the window, slides, text, pictures, SmartArt) |
 

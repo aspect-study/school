@@ -243,7 +243,7 @@
       ]
     },
     "craft-corner": {
-      "lessons": 7,
+      "lessons": 8,
       "exams": 0,
       "ids": [
         "woodbamboo",
@@ -252,7 +252,8 @@
         "repairsafety",
         "repairtools",
         "repairmaterials",
-        "servicecost"
+        "servicecost",
+        "repairwood"
       ]
     }
   };

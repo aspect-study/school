@@ -581,6 +581,7 @@ const PRECACHE = [
   'subjects/grade-5/tle/lessons/14-repair-tools.js',
   'subjects/grade-5/tle/lessons/15-repair-materials.js',
   'subjects/grade-5/tle/lessons/16-service-cost.js',
+  'subjects/grade-5/tle/lessons/17-repairing-wood.js',
   'subjects/grade-5/tle/strategy.js',
   'subjects/grade-5/tle/subject.json',
   'subjects/grade-5/tle/type-it.js',

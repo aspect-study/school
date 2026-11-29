@@ -75,6 +75,11 @@ StudyKit.content('strategy', [
     body: 'Materials (add them all) &rarr; labor (<b>hours &times; hourly wage</b>) &rarr; add the overhead for the <b>total cost before profit</b> &rarr; profit (<b>total cost &times; profit %</b>) &rarr; <b>final service cost = total cost + profit</b>. Electricity, water, rent and advertising are <b>overhead</b>, not direct costs.'
   },
   {
+    kicker: 'Repair Tip #5',
+    title: 'Three wood repairs, three orders',
+    body: 'Broken chair leg: <b>upside down, check, measure, mark, cut, nail</b>. Scratch: <b>sand, wood filler, sand again, varnish or paint</b>. Water damage: <b>wipe, sand lightly, wood stain or varnish</b>. If a True/False item swaps two steps, it is False.'
+  },
+  {
     kicker: 'General Tip',
     title: 'Read it again before you lock it in',
     body: 'Go over the question one more time with your answer in mind. If the two still fit what the lesson taught, you are done.'
