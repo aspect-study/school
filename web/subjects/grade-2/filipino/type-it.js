@@ -29,5 +29,7 @@ StudyKit.content('typeIt', {
   'Anong magalang na salita ang ginagamit sa paghingi ng tawad?': [],
   'Anong magalang na salita ang ginagamit sa magalang na paghingi?': [],
   'Alin ang pangngalang lansakan sa pangungusap?\n"May kawan ng baka sa bukid."': [],
-  'Alin ang pangngalang lansakan sa pangungusap?\n"Ang hukbo ng mga sundalo ay nagmartsa."': []
+  'Alin ang pangngalang lansakan sa pangungusap?\n"Ang hukbo ng mga sundalo ay nagmartsa."': [],
+  'Anong uri ng pangungusap ang nagpapahayag ng matinding damdamin?': [],
+  'Anong uri ng pangungusap ang magalang na utos na may "paki"?': []
 });
