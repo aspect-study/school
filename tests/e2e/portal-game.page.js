@@ -20,6 +20,7 @@
     setTimeout(function () {
       localStorage.setItem('e2e_portal_returned', String(Nav.current()));
       document.getElementById('nav-back').click();
+      document.getElementById('nav-leave').click();
     }, 900);
     return;
   }
@@ -31,5 +32,5 @@
     }, 100);
     return;
   }
-  setTimeout(function () { document.getElementById('nav-back').click(); }, 100);
+  setTimeout(function () { document.getElementById('nav-back').click(); document.getElementById('nav-leave').click(); }, 100);
 })();

@@ -36,6 +36,7 @@
         o.quizScreen = localStorage.getItem('e2e_portal_quiz');
         o.innerBefore = { portal: !!(history.state && history.state.portal), length: history.length };
         document.querySelector('.w-portal-x').click();
+        document.querySelector('.w-portal-leave').click();
         D.pause();
         setTimeout(function () {
           o.innerClosed = !D.portal.isOpen();
@@ -122,6 +123,11 @@
         D.act();
         o.frames = document.querySelectorAll('.w-portal').length;
         document.querySelector('.w-portal-x').click();
+        o.xAsked = D.portal.isOpen() && !!document.querySelector('.w-portal-ask');
+        document.querySelector('.w-portal-keep').click();
+        o.xKept = D.portal.isOpen() && !document.querySelector('.w-portal-ask');
+        document.querySelector('.w-portal-x').click();
+        document.querySelector('.w-portal-leave').click();
         o.xClosed = !D.portal.isOpen() && !document.querySelector('.w-portal');
         D.pause();
         setTimeout(function () { inner(D, o); }, 300);

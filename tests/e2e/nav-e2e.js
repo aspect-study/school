@@ -22,7 +22,9 @@ for (const c of CASES) {
   assert.deepEqual(r.errors, [], c.id + ': page errors');
   assert.equal(r.barFirst, true, c.id + ': the bar is the first thing on the page');
   assert.equal(r.noFloatingMute, true, c.id + ': no floating sound button in games');
-  assert.equal(r.backFromHome, c.lobby, c.id + ': ← on the home goes to the lobby');
+  assert.equal(r.exitAsked, true, c.id + ': ← on the home asks "Leave the game?" first');
+  assert.equal(r.notGoneYet, true, c.id + ': nothing happens before Leave');
+  assert.equal(r.backFromHome, c.lobby, c.id + ': Leave on the home goes to the lobby');
   assert.equal(r.quizScreen, c.quiz, c.id + ': the quiz started');
   assert.equal(r.askShown, true, c.id + ': ← during a quiz asks first');
   assert.equal(r.keptScreen, c.quiz, c.id + ': Keep playing stays in the quiz');

@@ -12,6 +12,7 @@
       lessons: '📚 Lessons', lobby: '🏠 Lobby', town: '🏠 Back to town', homeTown: 'Back to town', soundOn: '🔊 Sound on', soundOff: '🔇 Sound off', soundPack: '🎵 Sounds',
       focusOn: '🎶 Focus music on', focusOff: '🎶 Focus music off', shop: '🪙 Shop',
       leaveTitle: 'Leave the quiz?', leaveBody: 'Points you earned are kept.',
+      exitTitle: 'Leave the game?',
       keep: 'Keep playing', leave: 'Leave'
     },
     grade2: {
@@ -20,6 +21,7 @@
       soundOff: '🔇 Sound off · Walang tunog', soundPack: '🎵 Sounds · Mga tunog',
       focusOn: '🎶 Focus music on · May musika', focusOff: '🎶 Focus music off · Walang musika', shop: '🪙 Shop · Tindahan',
       leaveTitle: 'Leave the quiz? · Aalis ka na ba sa pagsusulit?',
+      exitTitle: 'Leave the game? · Aalis ka na ba sa laro?',
       leaveBody: 'Points you earned are kept. · Hindi mawawala ang puntos mo.',
       keep: 'Keep playing', leave: 'Leave'
     }
@@ -41,7 +43,8 @@
     try { return JSON.parse(win.sessionStorage.getItem(WORLD_RETURN)); } catch (e) { return null; }
   }
 
-  // The rules, with no DOM: o = { home, lobby, away?, goHome, back?, inRound, go(url), ask(proceed, stay), history }.
+  // The rules, with no DOM: o = { home, lobby, away?, goHome, back?, inRound, go(url), ask(proceed, stay, exit), history }.
+  // Leaving the game (← on the game home, 🏠, Lobby, Shop) always asks; the back gesture never does on the game home.
   // away: where ← and 🏠 leave the game to (the world when she came from it); the shop always opens in the lobby.
   // History holds at most two entries per game: the game home, plus one {nav: id} entry for whatever inner screen is showing.
   function controller(o) {
@@ -57,6 +60,7 @@
       if (o.inRound()) o.ask(proceed, stay || function () {});
       else proceed();
     }
+    function exit(url) { o.ask(function () { o.go(url); }, function () {}, !o.inRound()); }
 
     return {
       current: function () { return current; },
@@ -72,12 +76,12 @@
         }
       },
       back: function () {
-        if (onHome()) o.go(o.away || o.lobby);
+        if (onHome()) exit(o.away || o.lobby);
         else guard(back);
       },
-      home: function () { guard(function () { o.go(o.away || o.lobby); }); },
+      home: function () { exit(o.away || o.lobby); },
       lessons: function () { if (!onHome()) guard(o.goHome); },
-      shop: function () { guard(function () { o.go(o.lobby + '#shop'); }); },
+      shop: function () { exit(o.lobby + '#shop'); },
       // The browser has already stepped back to the game-home entry when this runs.
       popstate: function () {
         if (pendingBacks > 0) { pendingBacks--; return; }
@@ -120,7 +124,7 @@
   function create(win, grade) {
     var doc = win.document;
     var t = forGrade(grade, TEXT[grade] || TEXT.grade5);
-    var ctl = null, sheet = null, dialog = null, menuBtn = null, soundBtn = null, focusBtn = null, packBtn = null, keepBtn = null;
+    var ctl = null, sheet = null, dialog = null, menuBtn = null, soundBtn = null, focusBtn = null, packBtn = null, keepBtn = null, titleEl = null;
     var pending = null, returnFocus = null;
 
     // Read at load: StudyKit drops the query on ?reset=1 but keeps embed=1, so a reload stays embedded.
@@ -194,8 +198,9 @@
     }
     function pick(fn) { return function () { closeSheet(); fn(); }; }
 
-    function ask(proceed, stay) {
+    function ask(proceed, stay, exit) {
       pending = { proceed: proceed, stay: stay };
+      lines(titleEl, exit ? t.exitTitle : t.leaveTitle);
       if (dialog.hidden) returnFocus = doc.activeElement;
       dialog.hidden = false;
       keepBtn.focus();
@@ -275,7 +280,7 @@
       box.setAttribute('role', 'alertdialog');
       box.setAttribute('aria-modal', 'true');
       box.setAttribute('aria-labelledby', 'nav-confirm-title');
-      var h = doc.createElement('h2');
+      var h = titleEl = doc.createElement('h2');
       h.id = 'nav-confirm-title';
       lines(h, t.leaveTitle);
       var p = doc.createElement('p');

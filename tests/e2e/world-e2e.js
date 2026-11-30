@@ -894,7 +894,7 @@ try {
   let html = fs.readFileSync(appFile('life-lab'), 'utf8');
   if (!html.includes(learnerTag)) throw new Error('learner.js tag not found in life-lab');
   html = html.replace(learnerTag, '<script>sessionStorage.setItem("world_return_v1", JSON.stringify(' + RETURN + '));</script>' + learnerTag);
-  const navDriver = 'var __went = null; Nav.go = function (u) { __went = u; }; document.getElementById("nav-home").click();'
+  const navDriver = 'var __went = null; Nav.go = function (u) { __went = u; }; document.getElementById("nav-home").click(); document.getElementById("nav-leave").click();'
     + '(function () { var pre = document.createElement("pre"); pre.id = "e2e-out"; pre.textContent = JSON.stringify({ went: __went, errors: window.__e2eErrors || [] }); document.body.appendChild(pre); })();';
   const gameFile = stage(path.join(work, 'game'), app('life-lab').page, injectDriver(html, navDriver), ENGINE_FILES);
   const g = readOutput(dumpDom(path.join(work, 'profile-game'), gameFile, ''));

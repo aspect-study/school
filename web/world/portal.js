@@ -127,9 +127,47 @@
     };
   }
 
-  // The frame: a full-screen layer with a card (the game's iframe) and a ✕ that always closes.
-  function view(doc, label, onX) {
-    var box = null, frame = null, opener = null;
+  // The frame: a full-screen layer with a card (the game's iframe) and a ✕. With words ({ ask, body, keep, leave },
+  // {name} in ask is the title) the ✕ asks first, so a stray tap does not close the game.
+  function view(doc, label, onX, words) {
+    var box = null, frame = null, opener = null, asking = null;
+    function stay() {
+      if (!asking) return;
+      asking.parentNode.removeChild(asking);
+      asking = null;
+    }
+    function confirm(card, title, x) {
+      if (asking) return;
+      asking = doc.createElement('div');
+      asking.className = 'w-portal-ask';
+      var panel = doc.createElement('div');
+      panel.className = 'w-portal-ask-box';
+      panel.setAttribute('role', 'alertdialog');
+      panel.setAttribute('aria-modal', 'true');
+      var h = doc.createElement('p');
+      h.className = 'w-portal-ask-title';
+      h.textContent = words.ask.replace(/{name}/g, title);
+      var p = doc.createElement('p');
+      p.textContent = words.body;
+      var keep = doc.createElement('button');
+      keep.type = 'button';
+      keep.className = 'w-portal-keep';
+      keep.textContent = words.keep;
+      keep.addEventListener('click', function () { stay(); x.focus(); });
+      var leave = doc.createElement('button');
+      leave.type = 'button';
+      leave.className = 'w-portal-leave';
+      leave.textContent = words.leave;
+      leave.addEventListener('click', function () { stay(); onX(); });
+      panel.appendChild(h);
+      panel.appendChild(p);
+      panel.appendChild(keep);
+      panel.appendChild(leave);
+      asking.appendChild(panel);
+      asking.addEventListener('click', function (e) { if (e.target === asking) { stay(); x.focus(); } });
+      card.appendChild(asking);
+      keep.focus();
+    }
     return {
       show: function (url, color, title, onLoad) {
         opener = doc.activeElement;
@@ -151,7 +189,7 @@
         x.className = 'w-portal-x';
         x.textContent = '✕';
         x.setAttribute('aria-label', label);
-        x.addEventListener('click', onX);
+        x.addEventListener('click', words ? function () { confirm(card, title, x); } : onX);
         card.appendChild(frame);
         card.appendChild(x);
         box.appendChild(card);
@@ -160,6 +198,7 @@
         frame.focus();
       },
       hide: function () {
+        asking = null;
         if (box && box.parentNode) box.parentNode.removeChild(box);
         box = frame = null;
         doc.documentElement.classList.remove('w-portal-on');

@@ -368,7 +368,7 @@
       render: function () { if (!lost) S.render(); },
       freeze: function (on) { ctl.freeze(on || talking || gameFreeze); },
       pauseWorld: pauseWorld,
-      view: W.Portal.view(doc, T.close, function () { portal.close(); }),
+      view: W.Portal.view(doc, T.close, function () { portal.close(); }, { ask: T.closeAsk, body: T.closeBody, keep: T.keepPlaying, leave: T.close }),
       history: root.history,
       origin: root.location.protocol === 'file:' ? 'null' : root.location.origin,
       raf: function (fn) { root.requestAnimationFrame(fn); },

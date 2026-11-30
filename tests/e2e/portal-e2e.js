@@ -82,7 +82,9 @@ function check(r) {
   assert.equal(r.entryAfter, false, 'the frame\'s history entry is gone');
   assert.equal(r.xOpen, 'open');
   assert.equal(r.frames, 1, 'a second tap while open opens nothing');
-  assert.equal(r.xClosed, true, '✕ closes at once');
+  assert.equal(r.xAsked, true, '✕ asks before closing');
+  assert.equal(r.xKept, true, 'Keep playing leaves the game open');
+  assert.equal(r.xClosed, true, 'Leave closes the frame');
   assert.equal(r.quizScreen, 'quizScreen', 'the game was on a quiz');
   assert.equal(r.innerBefore.portal, true, 'the frame has its own history entry while it is open');
   assert.equal(r.innerClosed, true, '✕ closes from a quiz');

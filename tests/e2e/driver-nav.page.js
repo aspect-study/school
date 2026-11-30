@@ -8,6 +8,9 @@
   out.noFloatingMute = !$('fx-mute');
 
   $('nav-back').click();
+  out.exitAsked = !$('nav-confirm').hidden && $('nav-confirm-title').textContent.indexOf('Leave the game?') === 0;
+  out.notGoneYet = went.length === 0;
+  $('nav-leave').click();
   out.backFromHome = went.pop();
 
   __NAV_QUIZ();
@@ -37,6 +40,7 @@
   out.packBack = window.Fx.pack() === packBefore;
   out.menuStillOpen = !$('nav-sheet').hidden;
   $('nav-shop').click();
+  $('nav-leave').click();
   out.shop = went.pop();
   out.menuClosed = $('nav-sheet').hidden;
 

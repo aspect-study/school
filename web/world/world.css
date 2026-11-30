@@ -385,5 +385,14 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #ffe3f1; col
   font: 800 1.15rem 'Baloo 2', system-ui, sans-serif; line-height: 1; cursor: pointer; transition: transform .08s; }
 .w-portal-x:active { transform: scale(.9); border-bottom-width: 2px; }
 .w-portal-x:focus-visible { outline: 3px solid #4a3a1a; outline-offset: 2px; }
+.w-portal-ask { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; background: rgba(0, 0, 0, .35); }
+.w-portal-ask-box { width: min(360px, 100%); padding: 20px; border-radius: 20px; background: #fff; color: #4a3a1a; text-align: center;
+  font: 600 1rem 'Baloo 2', system-ui, sans-serif; box-shadow: 0 12px 32px rgba(0, 0, 0, .25); }
+.w-portal-ask-title { margin: 0 0 6px; font-size: 1.25rem; font-weight: 800; }
+.w-portal-keep { display: block; width: 100%; min-height: 52px; margin-top: 14px; border: none; border-radius: 14px;
+  background: var(--portal-color, #ffb84d); color: #4a3a1a; font: 800 1.1rem 'Baloo 2', system-ui, sans-serif; cursor: pointer; }
+.w-portal-leave { display: block; margin: 10px auto 0; min-height: 44px; padding: 8px 22px; border: 2px solid currentColor;
+  border-radius: 999px; background: transparent; color: inherit; font: 700 1rem 'Baloo 2', system-ui, sans-serif; cursor: pointer; }
+.w-portal-keep:focus-visible, .w-portal-leave:focus-visible { outline: 3px solid #4a3a1a; outline-offset: 2px; }
 @keyframes w-portal-pop { from { transform: scale(.92); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .w-portal-card { animation: none; } }

@@ -5,7 +5,7 @@
   var BUTTONS = {
     mimiTalk: '💬 Talk to Mayor Mimi', goTrail: 'Go ▶', later: 'Later', counter: '🛍️ Open the shop',
     fortGo: '⚔️ Enter the Boss Fort!', seeBoss: '🎉 See the boss!', openChest: '🎁 Open!', fortClosed: '💤 Boss Fort',
-    go: 'Go to {name}!', mirror: '🪞 Change my look', signpost: '⚡ Quick travel', close: 'Close',
+    go: 'Go to {name}!', mirror: '🪞 Change my look', signpost: '⚡ Quick travel', close: 'Close', keepPlaying: 'Keep playing',
     toLobby: '🗺️ Back to the lobby', settings: '⚙️', parents: '🔒 For parents', on: 'On', off: 'Off',
     more: '💬 More', ask: '❓ Ask me!', bye: '👋 Bye', next: '❓ Next question', talkTo: '💬 Talk to {name}',
     listen: '🌳 Listen to the tree', reviewGame: '🔁 Review in the game', bunny: 'Bunny',
@@ -76,6 +76,7 @@
       decoHello: 'Tap a piece to put it in your room, or tap one in the room to move it.',
       decoMove: 'Tap a glowing square to move it there. ✨',
       term1: '📘 Term 1', term2: '🌟 Term 2', exam: 'Practice exam',
+      closeAsk: 'Close {name}?', closeBody: 'Points you earned are kept.',
       soon: 'Term 2 lessons for {name} are coming soon! 🌱',
       examNone: 'No Term 2 lessons yet. Check back soon! 🌱',
       places: {
@@ -134,6 +135,8 @@
       needMore: 'Kailangan mo pa ng {n} coins. 🪙 · You need {n} more coins. 🪙', placed: '🏠 Nasa kuwarto · In the room',
       decoHello: 'Pindutin ang isang gamit para ilagay ito sa kuwarto mo, o pindutin ang nasa kuwarto para ilipat ito. · Tap a piece to put it in your room, or tap one in the room to move it.',
       decoMove: 'Pindutin ang kumikinang na parisukat para ilipat ito roon. ✨ · Tap a glowing square to move it there. ✨',
+      closeAsk: 'Isasara mo na ba ang {name}? · Close {name}?',
+      closeBody: 'Hindi mawawala ang puntos mo. · Points you earned are kept.',
       term1: '📘 Unang Termino · Term 1', term2: '🌟 Ikalawang Termino · Term 2', exam: 'Pagsasanay na Pagsusulit · Practice exam',
       soon: 'Malapit na ang mga aralin sa Term 2 ng {name}! 🌱 · Term 2 lessons for {name} are coming soon! 🌱',
       examNone: 'Wala pang aralin sa Term 2. Bumalik ka ulit! 🌱 · No Term 2 lessons yet. Check back soon! 🌱',

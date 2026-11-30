@@ -204,6 +204,15 @@ Do not redo, re-plan or overwrite these. Each one has a spec and a plan in `docs
   English helper too (`en` on quiz items, `whyEn`, `badEn`). Math wrong answers name the slip and show the working
   with checked numbers. Math Mastery 18's first-step questions now start with enough money (a ₱1,500 option). New
   Term 2 lessons should be written in this style. Term 1 lessons still have the older short explanations.
+- Close confirmation (2026-11-30, the sisters asked after accidental closes): the world frame ✕ (`portal.js` view,
+  words from `text.js` closeAsk/closeBody) asks "Close {name}?" with Keep playing / Close; leaving a game from its bar
+  (← on the game home, 🏠, Lobby, Shop in `nav.js`) always asks "Leave the game?", and during a quiz still asks
+  "Leave the quiz?". The back gesture on the game home, Escape in the world and small message popups do not ask.
+- Grade 2 fixes from the sisters' screenshots (2026-11-30): Kuwentista 19's Wasto/Di-Wasto and "Ano ang mali"
+  helpers (`qen`) showed the corrected English sentence after "=", giving the answer away; they now read "Is the
+  sentence written correctly? (meaning: the children are playing)", lower case, no end mark. Block Bot 18 keeps
+  the Practice 9 addition parts (in the book) and gained a card: "fewer" means subtract, "in total" and
+  "altogether" mean add, with the syrup problem worked out.
 
 ## Parked or excluded (ask the owner before starting)
 

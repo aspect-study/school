@@ -20,7 +20,7 @@ function setup(over = {}) {
     goHome: () => { log.push('goHome'); ctl.screen('home'); },
     inRound: () => round,
     go: (url) => log.push('go:' + url),
-    ask: (proceed, stay) => { asked = { proceed, stay }; log.push('ask'); },
+    ask: (proceed, stay, exit) => { asked = { proceed, stay }; log.push(exit ? 'ask:exit' : 'ask'); },
     history,
   }, over));
   return { ctl, log, history, setRound: (v) => { round = v; }, asked: () => asked };
@@ -32,10 +32,15 @@ test('the lobby is two folders up from the subject folder, per grade', () => {
   assert.equal(lobbyUrl(null), '../../../lobby/grade-5.html');
 });
 
-test('← on the game home goes to the lobby', () => {
+test('← on the game home asks "Leave the game?"; Keep playing stays, Leave goes to the lobby', () => {
   const s = setup();
   s.ctl.back();
-  assert.deepEqual(s.log, ['go:../../../lobby/grade-5.html']);
+  assert.deepEqual(s.log, ['ask:exit']);
+  s.asked().stay();
+  assert.deepEqual(s.log, ['ask:exit']);
+  s.ctl.back();
+  s.asked().proceed();
+  assert.deepEqual(s.log, ['ask:exit', 'ask:exit', 'go:../../../lobby/grade-5.html']);
 });
 
 test('leaving the home pushes one history entry, later screens replace it, home goes back once', () => {
@@ -69,7 +74,7 @@ test('← during a round asks first: Keep playing stays, Leave goes home', () =>
   assert.deepEqual(s.log.slice(-2), ['goHome', 'back']);
 });
 
-test('🏠 asks during a round, then goes to the lobby; outside a round it goes at once', () => {
+test('🏠 always asks: the quiz question during a round, "Leave the game?" outside one', () => {
   const s = setup();
   s.ctl.screen('quizScreen');
   s.setRound(true);
@@ -79,13 +84,17 @@ test('🏠 asks during a round, then goes to the lobby; outside a round it goes 
   assert.equal(s.log.at(-1), 'go:../../../lobby/grade-5.html');
   s.setRound(false);
   s.ctl.home();
+  assert.equal(s.log.at(-1), 'ask:exit');
+  s.asked().proceed();
   assert.equal(s.log.at(-1), 'go:../../../lobby/grade-5.html');
 });
 
-test('Shop goes to the lobby with #shop', () => {
+test('Shop asks first, then goes to the lobby with #shop', () => {
   const s = setup();
   s.ctl.shop();
-  assert.deepEqual(s.log, ['go:../../../lobby/grade-5.html#shop']);
+  assert.deepEqual(s.log, ['ask:exit']);
+  s.asked().proceed();
+  assert.deepEqual(s.log, ['ask:exit', 'go:../../../lobby/grade-5.html#shop']);
 });
 
 test('Lessons does nothing on the game home and goes home from inside', () => {
@@ -189,9 +198,12 @@ test('🏠 goes back to the world when the game was opened from it', () => {
 test('with a world to go back to, ← and 🏠 go there and the shop still opens in the lobby', () => {
   const s = setup({ away: '../../../world/grade-5.html' });
   s.ctl.back();
+  s.asked().proceed();
   s.ctl.home();
+  s.asked().proceed();
   s.ctl.shop();
-  assert.deepEqual(s.log, ['go:../../../world/grade-5.html', 'go:../../../world/grade-5.html', 'go:../../../lobby/grade-5.html#shop']);
+  s.asked().proceed();
+  assert.deepEqual(s.log.filter((e) => e !== 'ask:exit'), ['go:../../../world/grade-5.html', 'go:../../../world/grade-5.html', 'go:../../../lobby/grade-5.html#shop']);
 });
 
 test('nav reads the same return key the world writes', () => {
