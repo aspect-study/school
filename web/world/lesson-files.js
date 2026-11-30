@@ -86,7 +86,8 @@
         "lessons/18-impormatibo.js",
         "lessons/19-wasto.js",
         "lessons/20-pananalita.js",
-        "lessons/21-lansakan.js"
+        "lessons/21-lansakan.js",
+        "lessons/22-uri.js"
       ]
     },
     "growing-good": {
@@ -140,7 +141,8 @@
         "lessons/20-mga-pagdiriwang-sa-ating-bansa.js",
         "lessons/21-katutubong-pamayanan.js",
         "lessons/22-katutubong-pamayanan-sa-luzon.js",
-        "lessons/23-katutubong-pamayanan-sa-visayas-at-mindanao.js"
+        "lessons/23-katutubong-pamayanan-sa-visayas-at-mindanao.js",
+        "lessons/24-balik-aral-unang-lagumang-pagsusulit.js"
       ]
     },
     "block-bot": {
@@ -310,7 +312,8 @@
         "lessons/29-purpose-four.js",
         "lessons/30-narrative-elements.js",
         "lessons/31-freytag-flashback.js",
-        "lessons/32-sequencing-events.js"
+        "lessons/32-sequencing-events.js",
+        "lessons/33-st1-review.js"
       ]
     },
     "wikaharian": {
@@ -402,7 +405,8 @@
         "lessons/18-art-mediums.js",
         "lessons/19-okir-patterns.js",
         "lessons/20-art-techniques.js",
-        "lessons/21-christmas-song.js"
+        "lessons/21-christmas-song.js",
+        "lessons/22-st1review.js"
       ]
     },
     "rally-ready": {

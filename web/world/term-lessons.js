@@ -34,7 +34,7 @@
       ]
     },
     "kuwentista": {
-      "lessons": 6,
+      "lessons": 7,
       "exams": 0,
       "ids": [
         "tagpuan",
@@ -42,7 +42,8 @@
         "impormatibo",
         "wasto",
         "pananalita",
-        "lansakan"
+        "lansakan",
+        "uri"
       ]
     },
     "growing-good": {
@@ -59,7 +60,7 @@
       ]
     },
     "batang-bayani": {
-      "lessons": 9,
+      "lessons": 10,
       "exams": 0,
       "ids": [
         "Ano ang Kultura?",
@@ -70,7 +71,8 @@
         "Mga Pagdiriwang sa Ating Bansa",
         "Katutubong Pamayanan",
         "Katutubong Pamayanan sa Luzon",
-        "Katutubong Pamayanan sa Visayas at Mindanao"
+        "Katutubong Pamayanan sa Visayas at Mindanao",
+        "Balik-Aral: Unang Lagumang Pagsusulit"
       ]
     },
     "block-bot": {
@@ -141,7 +143,7 @@
       ]
     },
     "page-turners": {
-      "lessons": 9,
+      "lessons": 10,
       "exams": 0,
       "ids": [
         "actionverbs",
@@ -152,7 +154,8 @@
         "purpose2",
         "narrative2",
         "freytag",
-        "sequencing2"
+        "sequencing2",
+        "st1review"
       ]
     },
     "wikaharian": {
@@ -194,7 +197,7 @@
       ]
     },
     "rhythm-hues": {
-      "lessons": 9,
+      "lessons": 10,
       "exams": 0,
       "ids": [
         "vocal-music",
@@ -205,7 +208,8 @@
         "art-mediums",
         "okir-patterns",
         "art-techniques",
-        "christmas-song"
+        "christmas-song",
+        "st1review"
       ]
     },
     "rally-ready": {
